@@ -1,0 +1,8 @@
+{
+  "name": "Calculadora Simples",
+  "short_name": "Calculadora",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f4f9",
+  "theme_color": "#4CAF50"
+}
